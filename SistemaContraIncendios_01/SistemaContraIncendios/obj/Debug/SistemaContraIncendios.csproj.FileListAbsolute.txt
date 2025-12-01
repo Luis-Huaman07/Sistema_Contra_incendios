@@ -1,0 +1,20 @@
+C:\Users\ASUS\Documents\UPN\3° Ciclo\Fundamentos de Algoritmos\SistemaContraIncendios_01\SistemaContraIncendios\bin\Debug\SistemaContraIncendios.exe.config
+C:\Users\ASUS\Documents\UPN\3° Ciclo\Fundamentos de Algoritmos\SistemaContraIncendios_01\SistemaContraIncendios\bin\Debug\SistemaContraIncendios.exe
+C:\Users\ASUS\Documents\UPN\3° Ciclo\Fundamentos de Algoritmos\SistemaContraIncendios_01\SistemaContraIncendios\bin\Debug\SistemaContraIncendios.pdb
+C:\Users\ASUS\Documents\UPN\3° Ciclo\Fundamentos de Algoritmos\SistemaContraIncendios_01\SistemaContraIncendios\bin\Debug\ClassLibrary1.dll
+C:\Users\ASUS\Documents\UPN\3° Ciclo\Fundamentos de Algoritmos\SistemaContraIncendios_01\SistemaContraIncendios\bin\Debug\ClassLibrary1.pdb
+C:\Users\ASUS\Documents\UPN\3° Ciclo\Fundamentos de Algoritmos\SistemaContraIncendios_01\SistemaContraIncendios\obj\Debug\SistemaContraIncendios.csproj.AssemblyReference.cache
+C:\Users\ASUS\Documents\UPN\3° Ciclo\Fundamentos de Algoritmos\SistemaContraIncendios_01\SistemaContraIncendios\obj\Debug\SistemaContraIncendios.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Documents\UPN\3° Ciclo\Fundamentos de Algoritmos\SistemaContraIncendios_01\SistemaContraIncendios\obj\Debug\SistemaC.3B4D20BE.Up2Date
+C:\Users\ASUS\Documents\UPN\3° Ciclo\Fundamentos de Algoritmos\SistemaContraIncendios_01\SistemaContraIncendios\obj\Debug\SistemaContraIncendios.exe
+C:\Users\ASUS\Documents\UPN\3° Ciclo\Fundamentos de Algoritmos\SistemaContraIncendios_01\SistemaContraIncendios\obj\Debug\SistemaContraIncendios.pdb
+D:\UPN\SistemaContraIncendios_01\SistemaContraIncendios\bin\Debug\SistemaContraIncendios.exe.config
+D:\UPN\SistemaContraIncendios_01\SistemaContraIncendios\bin\Debug\SistemaContraIncendios.exe
+D:\UPN\SistemaContraIncendios_01\SistemaContraIncendios\bin\Debug\SistemaContraIncendios.pdb
+D:\UPN\SistemaContraIncendios_01\SistemaContraIncendios\bin\Debug\ClassLibrary1.dll
+D:\UPN\SistemaContraIncendios_01\SistemaContraIncendios\bin\Debug\ClassLibrary1.pdb
+D:\UPN\SistemaContraIncendios_01\SistemaContraIncendios\obj\Debug\SistemaContraIncendios.csproj.AssemblyReference.cache
+D:\UPN\SistemaContraIncendios_01\SistemaContraIncendios\obj\Debug\SistemaContraIncendios.csproj.CoreCompileInputs.cache
+D:\UPN\SistemaContraIncendios_01\SistemaContraIncendios\obj\Debug\SistemaC.3B4D20BE.Up2Date
+D:\UPN\SistemaContraIncendios_01\SistemaContraIncendios\obj\Debug\SistemaContraIncendios.exe
+D:\UPN\SistemaContraIncendios_01\SistemaContraIncendios\obj\Debug\SistemaContraIncendios.pdb
